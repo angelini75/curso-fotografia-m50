@@ -16,12 +16,14 @@ Manual oficial de Canon en español: <https://cam.start.canon/es/C007/manual/htm
 
 ## Lentes
 
-Todavía sin anotar. El profesor los completa en el primer encuentro, leyendo los datos de una foto sacada con cada uno.
-
-| Lente | Nombre que figura en la foto | Distancia focal | Apertura máxima |
+| Lente | Distancia focal | Apertura máxima | Para qué sirve más |
 |---|---|---|---|
-| Corto | | | |
-| Largo | | | |
+| Corto | 15 a 45 mm | A confirmar (ver abajo) | Paisaje, interiores, cuerpo entero, lo cotidiano |
+| Largo | 55 a 200 mm | A confirmar (ver abajo) | Retrato con fondo borroso, detalles lejanos, comprimir el paisaje |
+
+Entre los dos queda un hueco de 45 a 55 mm, que en la práctica no se nota.
+
+**Apertura máxima.** Los lentes Canon EF-M con esas medidas son el 15-45 mm f/3.5-6.3 y el 55-200 mm f/4.5-6.3. Es lo más probable, pero falta confirmarlo: el profesor lo verifica en el primer encuentro leyendo los datos de una foto sacada con cada uno, y corrige esta tabla.
 
 Los números están también en el aro frontal de cada lente. Por ejemplo, `15-45mm 1:3.5-6.3` quiere decir que va de 15 a 45 mm y que la apertura máxima es f/3.5 en 15 mm y f/6.3 en 45 mm.
 

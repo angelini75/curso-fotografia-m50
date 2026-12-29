@@ -50,7 +50,7 @@ Así se ve una foto movida:
 
 ## Cómo poner la cámara
 
-1. Poné el lente **corto**.
+1. Poné el lente **corto** (el de 15-45 mm).
 2. Girá el dial de modos a **P**. La cámara decide la luz; vos te ocupás solo del enfoque.
 3. Apretá **Q/SET** y revisá tres cosas en el menú rápido:
    - Calidad de imagen: **L** (JPG grande). Si querés guardar también el RAW, **RAW + L**.
@@ -67,7 +67,7 @@ Son tres partes y unas doce fotos. Se puede hacer adentro de casa, de día, cerc
 
 ![Vista desde arriba de la mesa: tres objetos en diagonal a uno, dos y tres pasos de la cámara.](../figuras/01-mesa.svg)
 
-**Parte A. Elegir dónde enfocar (3 fotos).** Poné tres objetos en fila sobre una mesa, alejándose de vos: uno a un paso, otro a dos, otro a tres. Parate en la punta de la mesa, de modo que los veas en diagonal, y acercá el zoom todo lo que dé el lente. Sin moverte, sacá tres fotos: en la primera tocá la pantalla sobre el objeto de adelante, en la segunda sobre el del medio, en la tercera sobre el de atrás.
+**Parte A. Elegir dónde enfocar (3 fotos).** Poné tres objetos en fila sobre una mesa, alejándose de vos: uno a un paso, otro a dos, otro a tres. Parate en la punta de la mesa, de modo que los veas en diagonal, y llevá el zoom a 45 mm, el máximo de ese lente. Sin moverte, sacá tres fotos: en la primera tocá la pantalla sobre el objeto de adelante, en la segunda sobre el del medio, en la tercera sobre el de atrás.
 
 **Parte B. Hasta dónde me puedo acercar (4 fotos).** Elegí un objeto chico con detalle (una flor, una taza, una etiqueta). Sacale una foto desde un metro. Acercate la mitad y sacá otra. Seguí acercándote hasta que la cámara ya no logre enfocar (el recuadro no se pone verde). Retrocedé apenas y sacá la última foto que sí enfoca.
 
@@ -84,7 +84,7 @@ Después decile al profesor: **"Corregime el ejercicio 1."**
 Con los datos de cada foto:
 
 - Que haya alrededor de doce fotos en JPG, sacadas con la M50 y el lente corto.
-- Parte A: tres fotos con la misma distancia focal (la más larga del lente) y la misma apertura. Si cambian, es que te moviste o tocaste el zoom entre una y otra.
+- Parte A: tres fotos con la misma distancia focal (45 mm) y la misma apertura. Si cambian, es que te moviste o tocaste el zoom entre una y otra.
 - Parte C: la velocidad de cada foto. Si es más lenta que 1/60 s, es esperable que las dos primeras salgan movidas, y de eso se trata.
 
 Mirando las imágenes:
