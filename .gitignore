@@ -3,6 +3,9 @@ fotos/*
 !fotos/LEEME.md
 cuaderno/*
 !cuaderno/LEEME.md
+# Manuales y programas de Canon: tienen derechos de autor y pesan mucho.
+manuales/*
+!manuales/LEEME.md
 *.CR3
 *.cr3
 *.CR2

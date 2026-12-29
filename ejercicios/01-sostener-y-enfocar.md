@@ -27,7 +27,7 @@ En una foto real se ve así. Es la misma escena sacada dos veces desde el mismo 
 
 En automático, la cámara suele enfocar lo más cercano, lo que tiene más contraste o una cara si encuentra una. Muchas veces acierta. Cuando no, la foto queda nítida en el lugar equivocado y eso después no tiene arreglo. Por eso lo primero que se aprende es a decirle dónde.
 
-En la M50 es fácil: tocás la pantalla donde querés el enfoque y apretás el disparador en dos tiempos.
+En la M50 es fácil: tocás la pantalla donde querés el enfoque y apretás el disparador en dos tiempos (manual de la M50, página 60).
 
 ![Tres pasos: tocar la pantalla, apretar el disparador hasta la mitad para enfocar, y hasta el fondo para disparar.](../figuras/01-disparador-en-dos-tiempos.svg)
 
@@ -56,10 +56,11 @@ Así se ve una foto movida:
    - Calidad de imagen: **L** (JPG grande). Si querés guardar también el RAW, **RAW + L**.
    - Método AF: **AF 1 punto** (un solo recuadro, no el que busca caras).
    - Operación AF: **ONE SHOT**.
-4. En la pantalla vas a ver un recuadro chico. **Tocá la pantalla** donde querés que quede lo nítido y el recuadro se mueve ahí.
-5. Apretá el disparador **hasta la mitad**: el recuadro se pone verde y suena un pitido. Ahí enfocó. Sin soltar, terminá de apretar.
+4. Fijate que el **disparo táctil** esté apagado: es un ícono en la pantalla que tiene que decir OFF. Si está prendido, cada vez que toques la pantalla va a sacar una foto.
+5. En la pantalla vas a ver un recuadro chico. **Tocá la pantalla** donde querés que quede lo nítido y el recuadro se mueve ahí.
+6. Apretá el disparador **hasta la mitad**: el recuadro se pone verde y suenan dos pitidos. Ahí enfocó. Sin soltar, terminá de apretar.
 
-Si algo no aparece como dice acá, preguntale al profesor.
+Dónde está cada botón: mirá el esquema de [equipo.md](../equipo.md). En el manual de la M50 esto está en las páginas 60 (disparador), 148 (método de enfoque), 204 (disparo táctil) y 205 (calidad de imagen). Si algo no aparece como dice acá, preguntale al profesor.
 
 ## Qué fotografiar
 

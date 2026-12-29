@@ -8,6 +8,10 @@ Todos los videos enlazados son de **Belén Etchegaray** ([canal de YouTube](http
 
 Los dibujos de la carpeta `figuras/` se hicieron para este curso.
 
+## Manual de la cámara
+
+Las instrucciones sobre botones y menús se verificaron con el manual de usuario de la Canon EOS M50 (Canon Inc., 2017). El manual no está en este repositorio y no se copió nada de él: se citan sus páginas y las figuras se dibujaron de nuevo.
+
 ## Fotos de ejemplo
 
 Las fotos de ejemplo son de Wikimedia Commons y se muestran desde allí, sin copiarlas ni modificarlas. Cada una lleva autor y licencia al pie, en el ejercicio donde aparece.

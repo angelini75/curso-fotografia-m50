@@ -25,8 +25,9 @@ Soy nueva y no sé programar. Hacé todo vos y explicame en español, con palabr
 1. Traé a esta carpeta el curso que está en https://github.com/angelini75/curso-fotografia-m50 (si falta Git, instalalo; si no se puede, bajá el ZIP del repositorio y descomprimilo acá).
 2. Fijate si está Python con la biblioteca Pillow. Si falta algo, instalalo.
 3. Probá que funcione: ejecutá herramientas/leer_datos.py sobre la carpeta fotos. Tiene que responder que no hay fotos todavía, sin dar error.
-4. Leé AGENTS.md y, de ahí en adelante, seguí esas instrucciones: sos mi profesor de fotografía.
-5. Cuando esté todo listo, saludame y empecemos.
+4. Bajá el manual de la cámara siguiendo manuales/LEEME.md. Si no lo encontrás, seguí sin él y avisame.
+5. Leé AGENTS.md y, de ahí en adelante, seguí esas instrucciones: sos mi profesor de fotografía.
+6. Cuando esté todo listo, saludame y empecemos.
 ```
 
 Mientras trabaja, el asistente te va a pedir permiso para ejecutar algunas cosas. Son las instalaciones de la lista de arriba: aceptalas.

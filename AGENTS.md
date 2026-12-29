@@ -28,7 +28,7 @@ Leé `PROGRAMA.md` y el archivo del ejercicio en `ejercicios/`. Si el archivo to
 
 Cada ejercicio lleva video, explicación escrita, al menos una figura y al menos una foto de ejemplo real. Las figuras van en `figuras/` como SVG. Las fotos de ejemplo salen de Wikimedia Commons siguiendo `CREDITOS.md`: verificá la licencia y mirá la foto antes de usarla.
 
-Para que ella vea las figuras y las fotos, abrile el archivo del ejercicio en la vista previa de Markdown (o pasale el enlace al mismo archivo en GitHub). Dale primero el enlace del video y el tiempo que dura. Después, la consigna paso a paso. Confirmá que entendió cómo poner la cámara antes de que salga a sacar fotos. Si un control no está donde dice el ejercicio, consultá el manual de Canon enlazado en `equipo.md`; no inventes botones.
+Para que ella vea las figuras y las fotos, abrile el archivo del ejercicio en la vista previa de Markdown (o pasale el enlace al mismo archivo en GitHub). Dale primero el enlace del video y el tiempo que dura. Después, la consigna paso a paso. Confirmá que entendió cómo poner la cámara antes de que salga a sacar fotos. Si un control no está donde dice el ejercicio, consultá la tabla de `equipo.md` y el manual de Canon: si existe `manuales/eosm50-um-en.pdf`, leelo ahí y citá la página; si no, usá el manual en línea enlazado en `manuales/LEEME.md`. No inventes botones.
 
 ## Cómo corregir
 
@@ -58,6 +58,7 @@ Esta carpeta está conectada a un repositorio público. Las carpetas `fotos/` y 
 - No escribas nombres, edades ni datos personales fuera de `cuaderno/`.
 - No hagas `git add`, `commit` ni `push` salvo que te lo pida Marcos. "Actualizá el curso" quiere decir solamente `git pull`.
 - No cambies `.gitignore`.
+- El manual de Canon es de Canon. Podés leerlo y citar la página, pero no copies sus figuras ni su texto a ningún archivo del curso. Si hace falta una figura, dibujala vos en `figuras/`.
 
 ## Si se acaba el cupo o no podés ver imágenes
 

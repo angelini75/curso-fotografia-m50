@@ -27,6 +27,7 @@ Hace falta la cámara con la batería cargada, una tarjeta, los dos lentes y una
 | `AGENTS.md` | Las reglas del profesor. |
 | `EMPEZAR.md` | Cómo instalar todo la primera vez, en tres pasos. |
 | `equipo.md` | La cámara y los lentes. |
+| `manuales/` | El manual de la cámara. Cada una baja su copia; no se sube a GitHub. |
 | `figuras/` | Los dibujos que acompañan a los ejercicios. |
 | `CREDITOS.md` | De quién son los videos y las fotos de ejemplo. |
 | `herramientas/leer_datos.py` | Lee con qué apertura, velocidad, ISO y lente se sacó cada foto. |

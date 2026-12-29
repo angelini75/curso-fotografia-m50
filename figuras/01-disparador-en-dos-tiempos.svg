@@ -25,7 +25,7 @@
     <rect x="150" y="84" width="34" height="34" rx="3" fill="#3b6ea8"/>
     <rect x="145" y="79" width="44" height="44" fill="none" stroke="#2f9e6b" stroke-width="4"/>
     <text x="20" y="196" font-size="14" fill="#5a6270">El recuadro se pone verde</text>
-    <text x="20" y="215" font-size="14" fill="#5a6270">y suena un pitido. No sueltes.</text>
+    <text x="20" y="215" font-size="14" fill="#5a6270">y suenan dos pitidos. No sueltes.</text>
   </g>
 
   <g transform="translate(610,70)">

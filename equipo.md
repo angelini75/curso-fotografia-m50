@@ -4,15 +4,29 @@
 
 Canon EOS M50. Sin espejo, sensor APS-C de 24 megapíxeles, montura EF-M, pantalla táctil que se rebate.
 
-Lo que hay que ubicar en el cuerpo:
+![Esquema de los controles de la M50 que usa el curso](figuras/00-controles-m50.svg)
 
-- **Dial de modos** (arriba): la posición verde es automático. Las que se usan en el curso son **P**, **Tv**, **Av** y **M**.
-- **Dial principal** (la rueda que rodea al disparador): cambia el valor que está activo.
-- **Pantalla táctil**: casi todo valor que se ve en pantalla se puede tocar para cambiarlo. Es el camino más fácil al principio.
-- **Botón Q/SET**: abre el menú rápido con calidad de imagen, modo de enfoque, balance de blancos, etc.
-- **Botón INFO**: cambia lo que muestra la pantalla. Una de las vistas tiene el histograma.
+Verificado con el manual de Canon de la EOS M50 (las páginas son las del PDF en inglés; ver `manuales/LEEME.md`).
 
-Manual oficial de Canon en español: <https://cam.start.canon/es/C007/manual/html/index.html>. Es el de la M50 Mark II, que tiene los mismos controles. Si algo de un ejercicio no coincide con lo que ves en la cámara, manda el manual.
+| Para | Se hace así | Página |
+|---|---|---|
+| Elegir el modo | Girar el dial de modos a **P**, **Tv**, **Av** o **M** | 62 |
+| Enfocar y disparar | Disparador hasta la mitad: enfoca y suenan dos pitidos. Hasta el fondo: dispara | 60 |
+| Elegir dónde enfoca | Tocar la pantalla en ese punto (con el método **AF 1 punto**) | 148 |
+| Cambiar el método de enfoque | **Q/SET** y elegir entre cara + seguimiento, zona o **AF 1 punto** | 148 |
+| Cambiar la apertura (modo Av) | Girar el dial principal | 171 |
+| Cambiar la velocidad (modo Tv) | Girar el dial principal | 170 |
+| En modo M | El dial principal cambia la velocidad. **Flecha de arriba** y después el dial: cambia la apertura | 172 |
+| Cambiar el ISO | Tocar el valor de ISO en la pantalla y moverlo con las flechas izquierda y derecha | 116 |
+| Aclarar u oscurecer la foto (P, Tv, Av) | **Flecha de arriba** y girar el dial. Va de −3 a +3 | 113 |
+| Ver el histograma | Apretar **INFO** hasta que aparezca | 66 |
+| Calidad de imagen (JPG, RAW) | **Q/SET** y elegir | 205 |
+| Temporizador de 2 o 10 segundos | **Q/SET** y elegir | 203 |
+| Apagar el disparo táctil | Tocar el ícono de disparo táctil en la pantalla hasta que diga OFF | 204 |
+
+**Disparo táctil.** Si está prendido, tocar la pantalla saca la foto en vez de solo mover el punto de enfoque. Para los ejercicios conviene tenerlo apagado.
+
+Si algo de un ejercicio no coincide con lo que ves en la cámara, manda el manual.
 
 ## Lentes
 
