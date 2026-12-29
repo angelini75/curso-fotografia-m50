@@ -21,7 +21,7 @@ Verificado con el manual de Canon de la EOS M50 (las páginas son las del PDF en
 | Aclarar u oscurecer la foto (P, Tv, Av) | **Flecha de arriba** y girar el dial. Va de −3 a +3 | 113 |
 | Ver el histograma | Apretar **INFO** hasta que aparezca | 66 |
 | Calidad de imagen (JPG, RAW) | **Q/SET** y elegir | 205 |
-| Temporizador de 2 o 10 segundos | **Q/SET** y elegir | 203 |
+| Temporizador | **Q/SET** y elegir | 203 |
 | Apagar el disparo táctil | Tocar el ícono de disparo táctil en la pantalla hasta que diga OFF | 204 |
 
 **Disparo táctil.** Si está prendido, tocar la pantalla saca la foto en vez de solo mover el punto de enfoque. Para los ejercicios conviene tenerlo apagado.
@@ -49,4 +49,4 @@ Hay un trípode profesional disponible. No hace falta en los primeros ejercicios
 - Ejercicios 2, 4 y 6: para comparar la misma escena cambiando un solo valor, sin que cambie el encuadre.
 - Ejercicio 11 (paisaje): poca luz, amanecer o atardecer.
 
-Con la cámara en el trípode conviene disparar con el temporizador de 2 segundos, para que el dedo no la mueva.
+Con la cámara en el trípode conviene disparar con el temporizador, para que el dedo no la mueva.
