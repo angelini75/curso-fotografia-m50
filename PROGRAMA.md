@@ -2,7 +2,18 @@
 
 Doce ejercicios. Cada uno trabaja una sola cosa. Los videos son del canal de Belén Etchegaray; "CAP" es el capítulo de su curso gratis de iniciación.
 
-Antes de empezar, si querés: [CAP 1, presentación](https://www.youtube.com/watch?v=LIYJm9ewXvU) (3 min), [CAP 2, qué es fotografía](https://www.youtube.com/watch?v=Cme4K5fsBYU) (7 min) y [CAP 4, qué tipo de cámara tenés](https://www.youtube.com/watch?v=WCBIPT3vfo4) (12 min).
+## Paso cero. Antes de la cámara
+
+Cuatro videos cortos, en orden y sin ejercicio. Se miran una vez, antes del ejercicio 1.
+
+1. [CAP 1. Presentación del curso](https://www.youtube.com/watch?v=LIYJm9ewXvU) (3 min)
+2. [CAP 2. Qué es fotografía](https://www.youtube.com/watch?v=Cme4K5fsBYU) (7 min)
+3. [CAP 3. Tu cámara ideal para naturaleza](https://www.youtube.com/watch?v=G19K46pTleQ). Habla de elegir cámara. Como la cámara ya está, se puede mirar por arriba.
+4. [CAP 4. Qué tipo de cámara tenés](https://www.youtube.com/watch?v=WCBIPT3vfo4) (12 min)
+
+El CAP 5, sobre los lentes, está en el ejercicio 7.
+
+## Los ejercicios
 
 | N.º | Tema | Qué vas a poder hacer | Videos | Modo |
 |---|---|---|---|---|

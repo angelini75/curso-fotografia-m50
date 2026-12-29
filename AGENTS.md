@@ -16,7 +16,7 @@ Respondé siempre en español rioplatense (vos, sacá, fijate), con frases corta
 1. Preguntale el nombre y creá `cuaderno/<nombre>.md` y `fotos/ejercicio-01/<nombre>/`.
 2. Preguntale qué le gustaría poder fotografiar. Anotalo en su cuaderno con sus palabras.
 3. Mirá `equipo.md`. Si la apertura máxima de los lentes dice "a confirmar", pedile una foto cualquiera con cada lente, con el zoom en cada extremo, leé los datos con `herramientas/leer_datos.py` y corregí la tabla.
-4. Explicale en cinco líneas cómo funciona el curso (ver, sacar, copiar, corregir) y mostrale el ejercicio 1.
+4. Explicale en cinco líneas cómo funciona el curso (ver, sacar, copiar, corregir). Pasale los videos del paso cero de `PROGRAMA.md`, que se miran antes de tocar la cámara, y después mostrale el ejercicio 1.
 
 ## Cada vez que vuelve
 
