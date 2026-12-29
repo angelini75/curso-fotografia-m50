@@ -23,4 +23,6 @@ Para cerrar: [CAP 17, cómo saber qué hicimos mal](https://www.youtube.com/watc
 
 **Nota sobre moda.** El canal es de naturaleza y no tiene videos de retrato ni de moda. El ejercicio 12 se apoya en todo lo anterior (diafragma, lentes, luz, composición) y suma lo propio de fotografiar personas: distancia, altura de la cámara, fondo y cómo dirigir a quien posa.
 
+**Trípode.** Hay uno disponible. Se usa en los ejercicios 3 y 11, y ayuda en el 2, el 4 y el 6 para repetir la misma escena sin que cambie el encuadre. El detalle está en [equipo.md](equipo.md).
+
 Los ejercicios 2 a 12 se escriben después de probar el primero.

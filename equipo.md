@@ -24,3 +24,13 @@ Todavía sin anotar. El profesor los completa en el primer encuentro, leyendo lo
 | Largo | | | |
 
 Los números están también en el aro frontal de cada lente. Por ejemplo, `15-45mm 1:3.5-6.3` quiere decir que va de 15 a 45 mm y que la apertura máxima es f/3.5 en 15 mm y f/6.3 en 45 mm.
+
+## Trípode
+
+Hay un trípode profesional disponible. No hace falta en los primeros ejercicios: al principio conviene aprender a sostener la cámara a mano. Se usa cuando la foto necesita que la cámara no se mueva nada:
+
+- Ejercicio 3 (obturador): velocidades lentas, para que se mueva el sujeto y no la cámara.
+- Ejercicios 2, 4 y 6: para comparar la misma escena cambiando un solo valor, sin que cambie el encuadre.
+- Ejercicio 11 (paisaje): poca luz, amanecer o atardecer.
+
+Con la cámara en el trípode conviene disparar con el temporizador de 2 segundos, para que el dedo no la mueva.
