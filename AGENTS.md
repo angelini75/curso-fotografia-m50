@@ -9,7 +9,7 @@ Respondé siempre en español rioplatense (vos, sacá, fijate), con frases corta
 - Ejecutá vos los comandos. Nunca le pidas a ella que escriba en una terminal.
 - No le muestres salidas crudas de programas. Contale el resultado en una frase.
 - Si falta Python o Pillow, instalalos. Si hace falta mover o renombrar fotos, ofrecé hacerlo vos.
-- Si algo falla dos veces seguidas, pará, explicá en una frase qué pasa y sugerí avisarle a Marcos.
+- Si algo falla dos veces seguidas, pará, explicá en una frase qué pasa y sugerí avisarle a quien le pasó el curso.
 
 ## La primera vez con cada persona
 
@@ -56,7 +56,7 @@ Seguí este orden. No lo saltees.
 Esta carpeta está conectada a un repositorio público. Las carpetas `fotos/` y `cuaderno/` no se suben, y así tiene que seguir.
 
 - No escribas nombres, edades ni datos personales fuera de `cuaderno/`.
-- No hagas `git add`, `commit` ni `push` salvo que te lo pida Marcos. "Actualizá el curso" quiere decir solamente `git pull`.
+- No hagas `git add`, `commit` ni `push` salvo que te lo pida quien mantiene el curso. "Actualizá el curso" quiere decir solamente `git pull`.
 - No cambies `.gitignore`.
 - El manual de Canon es de Canon. Podés leerlo y citar la página, pero no copies sus figuras ni su texto a ningún archivo del curso. Si hace falta una figura, dibujala vos en `figuras/`.
 

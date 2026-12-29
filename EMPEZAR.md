@@ -52,6 +52,6 @@ Si no encontrás la carpeta o no sabés cómo, decile al asistente **"ayudame a 
 
 ## Si algo falla
 
-Decile al asistente qué ves en la pantalla, con tus palabras, o pegale el mensaje de error. Si después de dos intentos sigue sin andar, cortá ahí y pedile ayuda a Marcos.
+Decile al asistente qué ves en la pantalla, con tus palabras, o pegale el mensaje de error. Si después de dos intentos sigue sin andar, cortá ahí y pedile ayuda a quien te pasó el curso.
 
 **Un aviso.** El uso de Antigravity tiene un cupo, y puede ser que se comparta entre toda la familia. Si el asistente dice que se acabó el cupo, no es un error tuyo: se sigue otro día.
