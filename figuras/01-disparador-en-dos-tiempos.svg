@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 330" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">El disparador se aprieta en dos tiempos</title>
+  <desc id="d">Tres pasos: tocar la pantalla para ubicar el recuadro, apretar el disparador hasta la mitad para enfocar (el recuadro se pone verde) y apretarlo hasta el fondo para sacar la foto.</desc>
+  <rect width="900" height="330" fill="#ffffff"/>
+  <text x="30" y="38" font-size="22" font-weight="600" fill="#1d2129">El disparador se aprieta en dos tiempos</text>
+
+  <g transform="translate(30,70)">
+    <rect width="260" height="230" rx="10" fill="#f4f6f9"/>
+    <text x="20" y="34" font-size="16" font-weight="600" fill="#1d2129">1. Tocás la pantalla</text>
+    <rect x="40" y="56" width="180" height="110" rx="6" fill="#2b2f36"/>
+    <rect x="48" y="64" width="164" height="94" rx="3" fill="#dfe5ec"/>
+    <circle cx="96" cy="124" r="20" fill="#c2553a" opacity="0.55"/>
+    <rect x="150" y="84" width="34" height="34" rx="3" fill="#3b6ea8" opacity="0.55"/>
+    <rect x="145" y="79" width="44" height="44" fill="none" stroke="#ffffff" stroke-width="3"/>
+    <text x="20" y="196" font-size="14" fill="#5a6270">El recuadro blanco va</text>
+    <text x="20" y="215" font-size="14" fill="#5a6270">adonde pusiste el dedo.</text>
+  </g>
+
+  <g transform="translate(320,70)">
+    <rect width="260" height="230" rx="10" fill="#f4f6f9"/>
+    <text x="20" y="34" font-size="16" font-weight="600" fill="#1d2129">2. Hasta la mitad: enfoca</text>
+    <rect x="40" y="56" width="180" height="110" rx="6" fill="#2b2f36"/>
+    <rect x="48" y="64" width="164" height="94" rx="3" fill="#dfe5ec"/>
+    <circle cx="96" cy="124" r="20" fill="#c2553a" opacity="0.35"/>
+    <rect x="150" y="84" width="34" height="34" rx="3" fill="#3b6ea8"/>
+    <rect x="145" y="79" width="44" height="44" fill="none" stroke="#2f9e6b" stroke-width="4"/>
+    <text x="20" y="196" font-size="14" fill="#5a6270">El recuadro se pone verde</text>
+    <text x="20" y="215" font-size="14" fill="#5a6270">y suena un pitido. No sueltes.</text>
+  </g>
+
+  <g transform="translate(610,70)">
+    <rect width="260" height="230" rx="10" fill="#f4f6f9"/>
+    <text x="20" y="34" font-size="16" font-weight="600" fill="#1d2129">3. Hasta el fondo: dispara</text>
+    <rect x="40" y="56" width="180" height="110" rx="6" fill="#2b2f36"/>
+    <rect x="48" y="64" width="164" height="94" rx="3" fill="#ffffff"/>
+    <circle cx="96" cy="124" r="20" fill="#c2553a" opacity="0.35"/>
+    <rect x="150" y="84" width="34" height="34" rx="3" fill="#3b6ea8"/>
+    <text x="20" y="196" font-size="14" fill="#5a6270">Apretá suave, sin sacudir</text>
+    <text x="20" y="215" font-size="14" fill="#5a6270">la cámara.</text>
+  </g>
+</svg>

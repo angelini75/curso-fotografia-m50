@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Cómo armar la mesa de la parte A</title>
+  <desc id="d">Vista desde arriba de una mesa con tres objetos en diagonal, a uno, dos y tres pasos de la cámara, que está en una punta.</desc>
+  <rect width="900" height="300" fill="#ffffff"/>
+  <text x="30" y="38" font-size="22" font-weight="600" fill="#1d2129">Parte A: cómo armar la mesa (vista desde arriba)</text>
+  <rect x="150" y="80" width="700" height="170" rx="8" fill="#efe6d8" stroke="#cdbfa8" stroke-width="2"/>
+  <g transform="translate(90,210)">
+    <rect x="-26" y="-16" width="40" height="32" rx="5" fill="#2b2f36"/>
+    <rect x="14" y="-10" width="18" height="20" rx="3" fill="#2b2f36"/>
+    <text x="-6" y="44" font-size="14" text-anchor="middle" fill="#1d2129" font-weight="600">Vos</text>
+  </g>
+  <line x1="126" y1="204" x2="760" y2="112" stroke="#8a93a0" stroke-width="1.5" stroke-dasharray="5 6"/>
+  <circle cx="320" cy="176" r="20" fill="#c2553a"/>
+  <rect x="520" y="127" width="40" height="40" rx="4" fill="#3b6ea8"/>
+  <path d="M760 90 L784 134 L736 134 Z" fill="#b8892b"/>
+  <text x="320" y="224" font-size="14" text-anchor="middle" fill="#1d2129">a un paso</text>
+  <text x="540" y="194" font-size="14" text-anchor="middle" fill="#1d2129">a dos pasos</text>
+  <text x="760" y="160" font-size="14" text-anchor="middle" fill="#1d2129">a tres pasos</text>
+  <text x="150" y="278" font-size="14" fill="#5a6270">En diagonal, para que se vean los tres sin taparse. Zoom al máximo. No te muevas entre fotos.</text>
+</svg>

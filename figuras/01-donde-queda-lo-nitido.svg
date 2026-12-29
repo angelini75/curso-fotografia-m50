@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Dónde queda lo nítido según dónde enfocás</title>
+  <desc id="d">Tres vistas desde arriba de la misma escena: cámara a la izquierda y tres objetos cada vez más lejos. En cada vista la franja nítida está sobre un objeto distinto y los otros dos quedan borrosos.</desc>
+  <defs>
+    <filter id="b" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4"/></filter>
+    <g id="cam">
+      <rect x="-26" y="-16" width="40" height="32" rx="5" fill="#2b2f36"/>
+      <rect x="14" y="-10" width="18" height="20" rx="3" fill="#2b2f36"/>
+    </g>
+  </defs>
+  <rect width="900" height="470" fill="#ffffff"/>
+  <text x="30" y="38" font-size="22" font-weight="600" fill="#1d2129">Una sola distancia queda nítida: la del punto donde enfocaste</text>
+  <text x="30" y="62" font-size="15" fill="#5a6270">La misma escena vista desde arriba. Lo único que cambia es dónde tocaste la pantalla.</text>
+
+  <!-- fila 1 -->
+  <g transform="translate(0,90)">
+    <text x="30" y="20" font-size="15" font-weight="600" fill="#1d2129">Foto 1</text>
+    <text x="30" y="40" font-size="14" fill="#5a6270">Tocás el de adelante</text>
+    <line x1="222" y1="50" x2="860" y2="50" stroke="#d5d9e0" stroke-width="1.5" stroke-dasharray="4 5"/>
+    <rect x="352" y="2" width="56" height="96" rx="6" fill="#2f7d5b" opacity="0.16"/>
+    <line x1="380" y1="2" x2="380" y2="98" stroke="#2f7d5b" stroke-width="2"/>
+    <use href="#cam" x="200" y="50"/>
+    <circle cx="380" cy="50" r="20" fill="#c2553a"/>
+    <rect x="552" y="30" width="40" height="40" rx="4" fill="#3b6ea8" filter="url(#b)"/>
+    <path d="M770 28 L794 72 L746 72 Z" fill="#b8892b" filter="url(#b)"/>
+    <text x="380" y="118" font-size="13" text-anchor="middle" fill="#2f7d5b" font-weight="600">nítido</text>
+    <text x="572" y="118" font-size="13" text-anchor="middle" fill="#5a6270">borroso</text>
+    <text x="770" y="118" font-size="13" text-anchor="middle" fill="#5a6270">muy borroso</text>
+  </g>
+  <!-- fila 2 -->
+  <g transform="translate(0,215)">
+    <text x="30" y="20" font-size="15" font-weight="600" fill="#1d2129">Foto 2</text>
+    <text x="30" y="40" font-size="14" fill="#5a6270">Tocás el del medio</text>
+    <line x1="222" y1="50" x2="860" y2="50" stroke="#d5d9e0" stroke-width="1.5" stroke-dasharray="4 5"/>
+    <rect x="536" y="2" width="72" height="96" rx="6" fill="#2f7d5b" opacity="0.16"/>
+    <line x1="572" y1="2" x2="572" y2="98" stroke="#2f7d5b" stroke-width="2"/>
+    <use href="#cam" x="200" y="50"/>
+    <circle cx="380" cy="50" r="20" fill="#c2553a" filter="url(#b)"/>
+    <rect x="552" y="30" width="40" height="40" rx="4" fill="#3b6ea8"/>
+    <path d="M770 28 L794 72 L746 72 Z" fill="#b8892b" filter="url(#b)"/>
+    <text x="380" y="118" font-size="13" text-anchor="middle" fill="#5a6270">borroso</text>
+    <text x="572" y="118" font-size="13" text-anchor="middle" fill="#2f7d5b" font-weight="600">nítido</text>
+    <text x="770" y="118" font-size="13" text-anchor="middle" fill="#5a6270">borroso</text>
+  </g>
+  <!-- fila 3 -->
+  <g transform="translate(0,340)">
+    <text x="30" y="20" font-size="15" font-weight="600" fill="#1d2129">Foto 3</text>
+    <text x="30" y="40" font-size="14" fill="#5a6270">Tocás el de atrás</text>
+    <line x1="222" y1="50" x2="860" y2="50" stroke="#d5d9e0" stroke-width="1.5" stroke-dasharray="4 5"/>
+    <rect x="722" y="2" width="96" height="96" rx="6" fill="#2f7d5b" opacity="0.16"/>
+    <line x1="770" y1="2" x2="770" y2="98" stroke="#2f7d5b" stroke-width="2"/>
+    <use href="#cam" x="200" y="50"/>
+    <circle cx="380" cy="50" r="20" fill="#c2553a" filter="url(#b)"/>
+    <rect x="552" y="30" width="40" height="40" rx="4" fill="#3b6ea8" filter="url(#b)"/>
+    <path d="M770 28 L794 72 L746 72 Z" fill="#b8892b"/>
+    <text x="380" y="118" font-size="13" text-anchor="middle" fill="#5a6270">muy borroso</text>
+    <text x="572" y="118" font-size="13" text-anchor="middle" fill="#5a6270">borroso</text>
+    <text x="770" y="118" font-size="13" text-anchor="middle" fill="#2f7d5b" font-weight="600">nítido</text>
+  </g>
+</svg>

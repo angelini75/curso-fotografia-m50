@@ -1,0 +1,9 @@
+# Lo personal queda solo en la computadora: fotos y cuadernos de avance.
+fotos/*
+!fotos/LEEME.md
+cuaderno/*
+!cuaderno/LEEME.md
+*.CR3
+*.cr3
+*.CR2
+__pycache__/
