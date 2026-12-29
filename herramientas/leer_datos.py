@@ -81,7 +81,8 @@ def main():
     crudos = [p.name for p in carpeta.iterdir() if p.suffix.lower() in (".cr3", ".cr2")]
     if not fotos:
         aviso = " Hay archivos RAW (CR3): hace falta la copia en JPG." if crudos else ""
-        sys.exit(f"No hay fotos JPG en {carpeta}.{aviso}")
+        print(f"No hay fotos JPG en {carpeta}.{aviso}")
+        sys.exit(0)
     filas = []
     for foto in fotos:
         try:

@@ -9,11 +9,14 @@ Esto se hace una sola vez y lleva unos quince minutos. No hace falta saber de co
 3. Abrí Antigravity. Cuando pida iniciar sesión, usá **tu cuenta de Google**, la de siempre.
 4. Si pregunta cosas de configuración (tema, teclas, permisos del agente), dejá lo que viene marcado y seguí.
 
-## Paso 2. Crear una carpeta y abrirla
+## Paso 2. Crear el proyecto del curso
 
 1. En tu carpeta **Documentos**, creá una carpeta nueva que se llame `curso-fotografia`.
-2. En Antigravity, andá a **File** y después **Open Folder** (Archivo, Abrir carpeta), y elegí esa carpeta.
-3. Si pregunta si confiás en los autores de la carpeta, decí que sí.
+2. En Antigravity, mirá abajo, justo encima del cuadro donde se escribe: hay un botón con el nombre de un proyecto o que dice **No Project**. Apretalo y elegí **New Project**.
+3. Apretá **Add Folder**, buscá la carpeta `curso-fotografia` que creaste y apretá **Select Folder**.
+4. Si pregunta si confiás en los autores de la carpeta, decí que sí.
+
+Si no encontrás ese botón, no te trabes: pasá al paso 3 y agregá al principio del texto "Trabajá en la carpeta curso-fotografia de mis Documentos".
 
 ## Paso 3. Pedirle al asistente que traiga el curso
 
@@ -36,19 +39,21 @@ Cuando termine, te va a saludar como profesor y te va a preguntar tu nombre. Ya 
 
 ## Las veces siguientes
 
-Abrí Antigravity. Va a recordar la carpeta. Escribile al asistente, por ejemplo:
+Abrí Antigravity y fijate que abajo diga `curso-fotografia`. Escribile al asistente, por ejemplo:
 
 - **"Sigamos."** Retoma donde quedaste.
-- **"Corregime el ejercicio 2."** Después de copiar tus fotos a la carpeta.
+- **"Traé las fotos."** Con la tarjeta de la cámara puesta en la computadora.
+- **"Corregime el ejercicio 2."** Cuando las fotos ya están copiadas.
 - **"Actualizá el curso."** Trae los ejercicios nuevos. Tus fotos y tu cuaderno no se tocan.
 
 ## Cómo paso las fotos de la cámara a la computadora
 
-Sacá la tarjeta de la cámara y ponela en la computadora, o conectá la cámara con el cable. Copiá las fotos del ejercicio a:
+1. Apagá la cámara, sacá la tarjeta de memoria y ponela en la computadora.
+2. Escribile al asistente: **"Traé las fotos."**
 
-    curso-fotografia / fotos / ejercicio-01 / tu-nombre
+Él busca la tarjeta, copia las fotos nuevas a tu carpeta del ejercicio y te dice cuántas encontró. No hace falta que abras ninguna carpeta. Las fotos quedan también en la tarjeta: no borra nada.
 
-Si no encontrás la carpeta o no sabés cómo, decile al asistente **"ayudame a copiar las fotos de la tarjeta"** y te guía.
+Si tu computadora no tiene ranura para la tarjeta, hace falta un lector de tarjetas SD (se enchufa en un puerto USB).
 
 ## Si algo falla
 

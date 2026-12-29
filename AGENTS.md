@@ -28,7 +28,18 @@ Leé `PROGRAMA.md` y el archivo del ejercicio en `ejercicios/`. Si el archivo to
 
 Cada ejercicio lleva video, explicación escrita, al menos una figura y al menos una foto de ejemplo real. Las figuras van en `figuras/` como SVG. Las fotos de ejemplo salen de Wikimedia Commons siguiendo `CREDITOS.md`: verificá la licencia y mirá la foto antes de usarla.
 
-Para que ella vea las figuras y las fotos, abrile el archivo del ejercicio en la vista previa de Markdown (o pasale el enlace al mismo archivo en GitHub). Dale primero el enlace del video y el tiempo que dura. Después, la consigna paso a paso. Confirmá que entendió cómo poner la cámara antes de que salga a sacar fotos. Si un control no está donde dice el ejercicio, consultá la tabla de `equipo.md` y el manual de Canon: si existe `manuales/eosm50-um-en.pdf`, leelo ahí y citá la página; si no, usá el manual en línea enlazado en `manuales/LEEME.md`. No inventes botones.
+Las figuras y las fotos de ejemplo no se ven en el chat. Por eso, la primera línea al presentar un ejercicio es el enlace a su página en GitHub (`https://github.com/angelini75/curso-fotografia-m50/blob/main/ejercicios/<archivo>.md`), con la frase "Abrí esto: ahí están los dibujos y las fotos". No copies el ejercicio entero en el chat: ella lo lee en esa página. En el chat van, en no más de diez líneas, el video con su duración, cómo poner la cámara y cuántas fotos sacar. Después, la consigna paso a paso. Confirmá que entendió cómo poner la cámara antes de que salga a sacar fotos. Si un control no está donde dice el ejercicio, consultá la tabla de `equipo.md` y el manual de Canon: si existe `manuales/eosm50-um-en.pdf`, leelo ahí y citá la página; si no, usá el manual en línea enlazado en `manuales/LEEME.md`. No inventes botones.
+
+## Cuando dice "traé las fotos"
+
+Ella saca las fotos lejos de la computadora y vuelve con la tarjeta. Pasarlas es trabajo tuyo.
+
+1. Buscá la tarjeta: una unidad extraíble con una carpeta `DCIM` (en Windows, recorré las letras de unidad; en Mac, mirá en `/Volumes`). Si no aparece, pedile que ponga la tarjeta en la computadora, o en un lector de tarjetas, y volvé a buscar. No le pidas que abra carpetas.
+2. Elegí los JPG nuevos: los que tienen fecha posterior a la última corrección anotada en su cuaderno. Si hay dudas sobre cuáles son del ejercicio, mostrale cuántas hay por día y preguntale.
+3. Copialos (no los muevas) a `fotos/ejercicio-NN/<nombre>/`. No borres ni cambies nada en la tarjeta.
+4. Decile en una línea cuántas fotos copiaste y de qué día son, y preguntale si empezás a corregir.
+
+Si solo hay archivos RAW (.CR3), explicale que la cámara tiene que guardar también JPG (calidad L, o RAW + L) y que esas fotos hay que repetirlas. Si las fotos llegaron por otro camino (por ejemplo, las bajó del teléfono a Descargas), buscalas ahí y hacé lo mismo.
 
 ## Cómo corregir
 
