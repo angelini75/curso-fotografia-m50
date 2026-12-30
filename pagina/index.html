@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Curso de fotografía con la M50</title>
+<meta name="claude:search" content="Página del curso de fotografía con la Canon EOS M50. Muestra el paso cero y el ejercicio 1 con videos, un dibujo, la lista de fotos para sacar y una zona para cargar las fotos, que lee los ajustes de cada una y arma un texto para llevar al profesor en Gemini. Clara, pensada para el teléfono.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  /* una columna angosta, como una libreta de campo; el verde es el del recuadro de enfoque de la cámara */
+  --bg:#F2F3EC; --card:#FFFFFF; --ink:#14201B; --mut:#4E5A53; --line:#D5D8CC; --soft:#E3E6D9;
+  --red:#C93A1E; --red-soft:#F6E1DB; --red-ink:#5E1A0C; --grn:#1B6B43;
+  --display:'Bricolage Grotesque','Trebuchet MS',sans-serif;
+  --body:'Instrument Sans','Segoe UI',sans-serif;
+  --mono:'JetBrains Mono',Consolas,monospace;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{background:var(--bg)}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.5}
+main{max-width:560px;margin:0 auto;padding:0 20px 80px;display:flex;flex-direction:column;gap:56px}
+header.top{max-width:560px;margin:0 auto;padding:28px 20px 0}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--mut)}
+h1,h2,h3{font-family:var(--display);font-weight:700;margin:0;text-wrap:balance;letter-spacing:-.015em}
+h1{font-size:clamp(38px,11vw,54px);line-height:1}
+h2{font-size:30px;line-height:1.08}
+h3{font-size:20px;line-height:1.2}
+p{margin:0}
+.mut{color:var(--mut)}
+.mono{font-family:var(--mono);font-size:12px}
+section{display:flex;flex-direction:column;gap:16px}
+.step{display:flex;align-items:center;gap:10px}
+.step b{font-family:var(--mono);font-size:12px;background:var(--soft);padding:4px 10px;border-radius:99px;font-weight:600}
+nav{display:flex;gap:8px;flex-wrap:wrap;margin-top:20px}
+nav a{font-family:var(--mono);font-size:12px;color:var(--ink);text-decoration:none;background:var(--soft);padding:8px 12px;border-radius:99px}
+a:focus-visible,button:focus-visible,input:focus-visible,label:focus-within{outline:3px solid var(--grn);outline-offset:2px}
+.video{display:flex;align-items:center;gap:14px;min-height:64px;padding:10px 14px;background:var(--card);border:1px solid var(--line);border-radius:10px;text-decoration:none;color:var(--ink)}
+.video.main{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.video .play{flex:none;width:44px;height:44px;border-radius:50%;border:1.5px solid currentColor;display:flex;align-items:center;justify-content:center}
+.video.main .play{background:var(--red);border-color:var(--red)}
+.video span.t{display:flex;flex-direction:column;font-weight:600}
+.video span.t small{font-family:var(--mono);font-size:12px;font-weight:400;opacity:.8}
+.card{display:flex;flex-direction:column;gap:12px;padding:16px;background:var(--card);border:1px solid var(--line);border-radius:10px}
+.checks{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.checks label{display:flex;gap:12px;align-items:flex-start;padding:10px 0;min-height:44px;cursor:pointer}
+.checks input{flex:none;width:22px;height:22px;margin:1px 0 0;accent-color:var(--grn)}
+.part .head{display:flex;align-items:baseline;gap:12px}
+.part .letter{font-family:var(--display);font-weight:700;font-size:36px;line-height:1;color:var(--red)}
+.dots{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.dots label{width:44px;height:44px;display:flex;align-items:center;justify-content:center;cursor:pointer}
+.dots input{width:26px;height:26px;margin:0;accent-color:var(--grn)}
+.tip{padding:12px 14px;background:var(--soft);border-radius:10px}
+.warn{padding:12px 14px;background:var(--red-soft);color:var(--red-ink);border-radius:10px}
+figure{margin:0;display:flex;flex-direction:column;gap:8px}
+figure svg{width:100%;height:auto;display:block;border-radius:8px}
+.pick{display:flex;align-items:center;justify-content:center;min-height:56px;border:2px dashed var(--ink);border-radius:10px;font-weight:600;cursor:pointer;background:var(--card);text-align:center;padding:8px 14px}
+.pick input{position:absolute;opacity:0;width:1px;height:1px}
+.sum{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:12px 14px;background:var(--ink);color:var(--bg);border-radius:10px}
+.sum b{font-weight:600}
+.facts{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px}
+.facts li{display:flex;gap:10px;align-items:baseline}
+.facts .k{font-family:var(--mono);font-size:12px;font-weight:600;flex:none;min-width:64px}
+.ok{color:var(--grn)} .no{color:var(--red)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+@media(min-width:520px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.tile{display:flex;flex-direction:column;gap:6px;min-width:0}
+.tile img,.tile .ph{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:6px;background:#26332C;display:block}
+.tile .row{display:flex;justify-content:space-between;align-items:center;gap:6px}
+.tile .name{font-family:var(--mono);font-size:11px;color:var(--mut);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.badge{font-family:var(--mono);font-size:11px;color:#fff;padding:2px 7px;border-radius:99px;flex:none}
+.badge.slow{background:var(--red)} .badge.none{background:var(--mut)} .badge.ex{background:var(--ink)}
+.tile .data{font-family:var(--mono);font-size:12px;font-weight:600;font-variant-numeric:tabular-nums}
+.btn{display:flex;align-items:center;justify-content:center;min-height:52px;padding:0 18px;border:0;border-radius:10px;font:600 16px var(--body);cursor:pointer;text-decoration:none}
+.btn.red{background:var(--red);color:#fff} .btn.line{background:var(--card);color:var(--ink);border:1.5px solid var(--ink)}
+.two{display:flex;gap:10px;flex-wrap:wrap} .two>*{flex:1 1 200px}
+textarea{width:100%;min-height:220px;padding:12px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);font:12px/1.5 var(--mono);resize:vertical}
+ol.how{margin:0;padding-left:22px;display:flex;flex-direction:column;gap:6px}
+footer{max-width:560px;margin:0 auto;padding:0 20px 40px;color:var(--mut);font-size:13px}
+footer a{color:var(--ink)}
+</style>
+</head>
+<body>
+<header class="top">
+  <p class="eyebrow">Curso de fotografía · Canon EOS M50</p>
+  <nav aria-label="Partes de la página">
+    <a href="#cero">0 · Antes</a><a href="#mirar">1 · Mirar</a><a href="#sacar">2 · Sacar</a><a href="#cargar">3 · Cargar</a><a href="#profesor">4 · Corregir</a>
+  </nav>
+</header>
+<main>
+
+<section id="cero" style="margin-top:36px">
+  <div class="step"><b>0</b><span class="eyebrow">Una sola vez</span></div>
+  <h2>Antes de la cámara</h2>
+  <p class="mut">Cuatro videos cortos, en orden y sin ejercicio. Son del curso gratis de Belén Etchegaray.</p>
+  <a class="video" href="https://www.youtube.com/watch?v=LIYJm9ewXvU"><span class="play" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16"><path d="M4 2 14 8 4 14Z" fill="currentColor"/></svg></span><span class="t">Presentación del curso<small>Capítulo 1 · 3 min</small></span></a>
+  <a class="video" href="https://www.youtube.com/watch?v=Cme4K5fsBYU"><span class="play" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16"><path d="M4 2 14 8 4 14Z" fill="currentColor"/></svg></span><span class="t">Qué es fotografía<small>Capítulo 2 · 7 min</small></span></a>
+  <a class="video" href="https://www.youtube.com/watch?v=G19K46pTleQ"><span class="play" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16"><path d="M4 2 14 8 4 14Z" fill="currentColor"/></svg></span><span class="t">Tu cámara ideal para naturaleza<small>Capítulo 3 · la cámara ya está: se puede mirar por arriba</small></span></a>
+  <a class="video" href="https://www.youtube.com/watch?v=WCBIPT3vfo4"><span class="play" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16"><path d="M4 2 14 8 4 14Z" fill="currentColor"/></svg></span><span class="t">Qué tipo de cámara tenés<small>Capítulo 4 · 12 min</small></span></a>
+</section>
+
+<section id="mirar">
+  <div class="step"><b>1</b><span class="eyebrow">Ejercicio 01 de 12 · Mirar</span></div>
+  <h1>Sostener y enfocar</h1>
+  <p class="mut" style="font-size:18px">Que salga nítido lo que vos elegís, y no lo que elige la cámara.</p>
+  <a class="video main" href="https://www.youtube.com/watch?v=feY3qrOR-Fo"><span class="play" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16"><path d="M4 2 14 8 4 14Z" fill="#fff"/></svg></span><span class="t">Cómo pararte y sostener la cámara<small>Capítulo 6 · 6 min</small></span></a>
+  <a class="video" href="https://www.youtube.com/watch?v=q1yvREN05DU"><span class="play" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16"><path d="M4 2 14 8 4 14Z" fill="currentColor"/></svg></span><span class="t">Factores que afectan al enfoque<small>Capítulo 7 · 21 min</small></span></a>
+  <h3 style="margin-top:8px">Una foto tiene una sola distancia nítida</h3>
+  <p>Lo que está más cerca o más lejos sale borroso. No es un defecto: es lo que permite que el fondo no distraiga. En la M50 tocás la pantalla donde querés el enfoque y apretás el disparador en dos tiempos.</p>
+  <figure>
+    <svg viewBox="0 0 350 200" role="img" aria-label="Tres objetos sobre una mesa. Está nítido el del medio; los otros dos se ven borrosos.">
+      <defs><filter id="fa" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="3.2"/></filter></defs>
+      <rect width="350" height="200" fill="#26332C"/><path d="M0 200V150L350 78V200Z" fill="#8C7A5B"/><path d="M0 150 350 78" stroke="#A6946F" stroke-width="2"/>
+      <g filter="url(#fa)"><ellipse cx="74" cy="184" rx="34" ry="10" fill="#000" opacity=".28"/><circle cx="70" cy="150" r="34" fill="#C93A1E"/><circle cx="60" cy="138" r="7" fill="#fff" opacity=".55"/></g>
+      <g><ellipse cx="179" cy="154" rx="26" ry="7" fill="#000" opacity=".28"/><circle cx="175" cy="128" r="26" fill="#E0A21B"/><circle cx="167" cy="119" r="6" fill="#fff" opacity=".55"/></g>
+      <g filter="url(#fa)"><ellipse cx="266" cy="131" rx="19" ry="5" fill="#000" opacity=".28"/><circle cx="262" cy="112" r="19" fill="#2F6FA3"/><circle cx="256" cy="105" r="4" fill="#fff" opacity=".55"/></g>
+      <rect x="143" y="96" width="64" height="64" fill="none" stroke="#5BE08F" stroke-width="2.5"/>
+    </svg>
+    <figcaption class="mono mut">El recuadro verde marca dónde enfocó la cámara.</figcaption>
+  </figure>
+  <div class="card">
+    <h3>Poné la cámara así</h3>
+    <ul class="checks">
+      <li><label><input type="checkbox" id="c1"><span>Lente corto, el de 15-45 mm</span></label></li>
+      <li><label><input type="checkbox" id="c2"><span>Dial de modos en <b>P</b></span></label></li>
+      <li><label><input type="checkbox" id="c3"><span>Botón Q/SET: calidad <b>L</b>, AF 1 punto, ONE SHOT</span></label></li>
+      <li><label><input type="checkbox" id="c4"><span>Disparo táctil en OFF</span></label></li>
+      <li><label><input type="checkbox" id="c5"><span>Probé: toco la pantalla, aprieto hasta la mitad, suenan dos pitidos</span></label></li>
+    </ul>
+  </div>
+</section>
+
+<section id="sacar">
+  <div class="step"><b>2</b><span class="eyebrow">Sacar</span></div>
+  <h2>Para llevar: doce fotos</h2>
+  <p class="mut">Tildá cada foto a medida que la sacás.</p>
+  <div class="card part">
+    <div class="head"><span class="letter">A</span><h3>Elegir dónde enfocar</h3></div>
+    <p>Tres objetos en fila sobre una mesa. Zoom en 45 mm. Sin moverte, tocá la pantalla sobre el de adelante, el del medio y el de atrás.</p>
+    <div class="dots" role="group" aria-label="Fotos de la parte A"><label><input type="checkbox" id="a1" aria-label="Foto 1"></label><label><input type="checkbox" id="a2" aria-label="Foto 2"></label><label><input type="checkbox" id="a3" aria-label="Foto 3"></label><span class="mono mut">3 fotos</span></div>
+  </div>
+  <div class="card part">
+    <div class="head"><span class="letter">B</span><h3>Hasta dónde me acerco</h3></div>
+    <p>Un objeto chico con detalle. Acercate de a poco hasta que el recuadro ya no se ponga verde. La última, apenas más atrás.</p>
+    <div class="dots" role="group" aria-label="Fotos de la parte B"><label><input type="checkbox" id="b1" aria-label="Foto 1"></label><label><input type="checkbox" id="b2" aria-label="Foto 2"></label><label><input type="checkbox" id="b3" aria-label="Foto 3"></label><label><input type="checkbox" id="b4" aria-label="Foto 4"></label><span class="mono mut">4 fotos</span></div>
+  </div>
+  <div class="card part">
+    <div class="head"><span class="letter">C</span><h3>Sostener</h3></div>
+    <p>Poca luz, algo quieto con letras. Dos como te salga. Tres con los codos pegados al cuerpo y soltando el aire.</p>
+    <div class="dots" role="group" aria-label="Fotos de la parte C"><label><input type="checkbox" id="d1" aria-label="Foto 1"></label><label><input type="checkbox" id="d2" aria-label="Foto 2"></label><label><input type="checkbox" id="d3" aria-label="Foto 3"></label><label><input type="checkbox" id="d4" aria-label="Foto 4"></label><label><input type="checkbox" id="d5" aria-label="Foto 5"></label><span class="mono mut">5 fotos</span></div>
+  </div>
+  <p class="tip">¿El recuadro no se pone verde? Estás demasiado cerca: retrocedé un paso.</p>
+</section>
+
+<section id="cargar">
+  <div class="step"><b>3</b><span class="eyebrow">Cargar</span></div>
+  <h2>Tus fotos</h2>
+  <p class="mut">Elegí las fotos del ejercicio. La página lee con qué ajustes sacaste cada una. Las fotos no salen de este aparato.</p>
+  <label class="pick">Elegir fotos<input type="file" id="fotos" accept="image/jpeg,.jpg,.jpeg,.cr3" multiple></label>
+  <div id="aviso" class="warn" hidden></div>
+  <div class="sum"><b id="cuantas">Ejemplo: 4 fotos</b><span class="mono" id="camara">así se va a ver con las tuyas</span></div>
+  <ul class="facts" id="hechos"></ul>
+  <div class="grid" id="grilla"></div>
+</section>
+
+<section id="profesor">
+  <div class="step"><b>4</b><span class="eyebrow">Corregir</span></div>
+  <h2>Llevar al profesor</h2>
+  <ol class="how">
+    <li>Copiá el texto.</li>
+    <li>Abrí Gemini, pegalo y adjuntá las mismas fotos.</li>
+    <li>El profesor primero te pregunta qué quisiste lograr. Después te dice una cosa que funcionó, una para cambiar y cómo repetirla.</li>
+  </ol>
+  <div class="two">
+    <button class="btn red" id="copiar" type="button">Copiar el texto</button>
+    <a class="btn line" href="https://gemini.google.com/app">Abrir Gemini</a>
+  </div>
+  <p class="mono ok" id="copiado" role="status"></p>
+  <label class="mono mut" for="texto">Texto para el profesor</label>
+  <textarea id="texto" readonly></textarea>
+</section>
+</main>
+<footer>
+  <p>Videos: Belén Etchegaray. Curso y reglas del profesor: <a href="https://github.com/angelini75/curso-fotografia-m50">github.com/angelini75/curso-fotografia-m50</a>.</p>
+</footer>
+
+<script>
+// Lee los datos EXIF de un JPG sin subirlo a ningún lado.
+function leerExif(buf){
+  const v=new DataView(buf); if(v.byteLength<4||v.getUint16(0)!==0xFFD8) return null;
+  let p=2;
+  while(p+4<v.byteLength){
+    const m=v.getUint16(p), len=v.getUint16(p+2);
+    if(m===0xFFE1 && v.getUint32(p+4)===0x45786966){ return tiff(v,p+10); }
+    if((m&0xFF00)!==0xFF00||m===0xFFDA) break;
+    p+=2+len;
+  }
+  return null;
+}
+function tiff(v,t){
+  const le=v.getUint16(t)===0x4949, u16=o=>v.getUint16(o,le), u32=o=>v.getUint32(o,le), out={};
+  const SZ={1:1,2:1,3:2,4:4,5:8,7:1,9:4,10:8};
+  function val(e){
+    const type=u16(e+2), n=u32(e+4), size=(SZ[type]||1)*n, o=size>4?t+u32(e+8):e+8;
+    if(o+size>v.byteLength) return undefined;
+    if(type===2){let s='';for(let i=0;i<n;i++){const c=v.getUint8(o+i); if(!c)break; s+=String.fromCharCode(c);} return s.trim();}
+    if(type===3) return u16(o);
+    if(type===4) return u32(o);
+    if(type===5){const d=u32(o+4); return d?u32(o)/d:0;}
+    if(type===10){const d=v.getInt32(o+4,le); return d?v.getInt32(o,le)/d:0;}
+    return undefined;
+  }
+  function ifd(o,tags){
+    if(o+2>v.byteLength) return; const n=u16(o);
+    for(let i=0;i<n;i++){const e=o+2+i*12; if(e+12>v.byteLength) return; const k=tags[u16(e)]; if(k) out[k]=val(e);}
+  }
+  ifd(t+u32(t+4),{0x0110:'camara',0x8769:'sub'});
+  if(out.sub) ifd(t+out.sub,{0x829A:'tiempo',0x829D:'f',0x8822:'programa',0x8827:'iso',0x9003:'fecha',0x920A:'focal',0xA434:'lente'});
+  delete out.sub; return out;
+}
+const MODOS={1:'M',2:'P',3:'Av',4:'Tv'};
+const vel=t=>!t?'':t>=1?String(+t.toFixed(1)):'1/'+Math.round(1/t);
+function linea(d){
+  if(!d||!d.f) return 'sin datos';
+  return Math.round(d.focal)+' mm · f/'+(+d.f.toFixed(1))+'\n'+vel(d.tiempo)+' s · ISO '+(d.iso||'?');
+}
+const EJEMPLO=[
+  {nombre:'IMG_0412',d:{focal:45,f:6.3,tiempo:1/80,iso:400,programa:2,camara:'Canon EOS M50'}},
+  {nombre:'IMG_0413',d:{focal:45,f:6.3,tiempo:1/80,iso:400,programa:2}},
+  {nombre:'IMG_0414',d:{focal:45,f:6.3,tiempo:1/60,iso:400,programa:2}},
+  {nombre:'IMG_0421',d:{focal:45,f:6.3,tiempo:1/8,iso:3200,programa:2}}];
+let fotos=EJEMPLO, esEjemplo=true;
+const $=id=>document.getElementById(id);
+function el(tag,cls,txt){const e=document.createElement(tag); if(cls)e.className=cls; if(txt!=null)e.textContent=txt; return e;}
+
+function pintar(){
+  const con=fotos.filter(x=>x.d&&x.d.f), sin=fotos.length-con.length;
+  $('cuantas').textContent=(esEjemplo?'Ejemplo: ':'')+fotos.length+(fotos.length===1?' foto':' fotos');
+  const cams=[...new Set(con.map(x=>x.d.camara).filter(Boolean))];
+  $('camara').textContent=esEjemplo?'así se va a ver con las tuyas':(cams.join(', ')||'sin datos de cámara');
+  const h=$('hechos'); h.textContent='';
+  const hecho=(k,t,cls)=>{const li=el('li'); li.append(el('span','k '+(cls||''),k),el('span',null,t)); h.append(li);};
+  const n45=con.filter(x=>Math.round(x.d.focal)===45).length, nP=con.filter(x=>x.d.programa===2).length;
+  const lentas=con.filter(x=>x.d.tiempo>1/60).length;
+  hecho(fotos.length+' / 12',fotos.length>=12?'Están las doce fotos.':'El ejercicio pide unas doce fotos.',fotos.length>=12?'ok':'no');
+  hecho(n45+' a 45 mm',n45>=3?'Alcanza para la parte A, que pide tres.':'La parte A pide tres fotos con el zoom en 45 mm.',n45>=3?'ok':'no');
+  hecho(nP+' en P',nP===con.length&&con.length?'Todas en modo P, como pide el ejercicio.':'El ejercicio se hace con el dial en P.',nP===con.length&&con.length?'ok':'no');
+  hecho(lentas+' lentas','Más lentas que 1/60: con el pulso pueden salir movidas. En la parte C es lo esperado.');
+  if(sin) hecho(sin+' sin datos','Esas fotos perdieron los ajustes. Suele pasar si viajaron por WhatsApp: pasalas de otra manera.','no');
+  const g=$('grilla'); g.textContent='';
+  for(const x of fotos){
+    const t=el('div','tile');
+    if(x.url){const i=el('img'); i.src=x.url; i.alt='Foto '+x.nombre; t.append(i);} else t.append(el('div','ph'));
+    const r=el('div','row'); r.append(el('span','name',x.nombre));
+    if(esEjemplo) r.append(el('span','badge ex','ejemplo'));
+    else if(!x.d||!x.d.f) r.append(el('span','badge none','sin datos'));
+    else if(x.d.tiempo>1/60) r.append(el('span','badge slow','lenta'));
+    t.append(r);
+    const d=el('div','data',linea(x.d)); d.style.whiteSpace='pre-line'; t.append(d); g.append(t);
+  }
+  $('texto').value=texto();
+}
+function texto(){
+  const filas=fotos.map(x=>{const d=x.d; if(!d||!d.f) return '- '+x.nombre+': sin datos';
+    return '- '+x.nombre+': '+Math.round(d.focal)+' mm, f/'+(+d.f.toFixed(1))+', '+vel(d.tiempo)+' s, ISO '+(d.iso||'?')+', modo '+(MODOS[d.programa]||'?');}).join('\n');
+  return 'Hola. Estoy haciendo un curso de fotografía con una Canon EOS M50 y lente 15-45 mm. Sé mi profesor.\n\n'+
+  'EJERCICIO 1: Sostener y enfocar.\nParte A (3 fotos): tres objetos en fila, zoom en 45 mm, enfocar cada vez uno distinto.\nParte B (4 fotos): acercarse a un objeto chico hasta que la cámara ya no enfoque.\nParte C (5 fotos): poca luz; dos sosteniendo mal la cámara y tres sosteniéndola bien.\n\n'+
+  'DATOS DE MIS FOTOS'+(esEjemplo?' (de ejemplo)':'')+':\n'+filas+'\n\n'+
+  'CÓMO QUIERO QUE CORRIJAS:\n1. Primero fijate si las fotos cumplen la consigna según los datos y decímelo.\n2. Antes de opinar, preguntame qué quise lograr y esperá mi respuesta.\n3. Mirá las fotos que adjunto y describí dónde quedó lo nítido.\n4. Devolveme tres cosas: una que funcionó y por qué, una sola para cambiar, y cómo repetir la foto con el ajuste concreto de la cámara.\n5. Sin notas ni puntajes. No elogies a la persona: hablá de la foto. Si algo es tu gusto, decí que es una opinión.\n6. Español rioplatense, frases cortas, sin jerga. Si no podés ver una foto, decilo.';
+}
+$('fotos').addEventListener('change',async e=>{
+  const fs=[...e.target.files], av=$('aviso'); av.hidden=true;
+  const crudos=fs.filter(f=>/\.cr[23]$/i.test(f.name)).length, jpg=fs.filter(f=>/\.jpe?g$/i.test(f.name)||f.type==='image/jpeg');
+  if(crudos){av.textContent=crudos+' archivos son RAW (.CR3) y no se pueden leer acá. Hace falta la copia en JPG: poné la calidad en L o en RAW + L.'; av.hidden=false;}
+  if(!jpg.length) return;
+  for(const x of fotos) if(x.url) URL.revokeObjectURL(x.url);
+  const lista=[];
+  for(const f of jpg){
+    let d=null; try{d=leerExif(await f.slice(0,262144).arrayBuffer());}catch(_){}
+    lista.push({nombre:f.name.replace(/\.[^.]+$/,''),d,url:URL.createObjectURL(f)});
+  }
+  fotos=lista; esEjemplo=false; pintar();
+});
+$('copiar').addEventListener('click',async()=>{
+  const t=$('texto');
+  try{await navigator.clipboard.writeText(t.value); $('copiado').textContent='Copiado. Ahora abrí Gemini y pegalo.';}
+  catch(_){t.focus(); t.select(); $('copiado').textContent='No se pudo copiar solo. El texto quedó seleccionado: copialo a mano.';}
+});
+pintar();
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
